@@ -1,0 +1,132 @@
+{
+  "reports": [
+    {
+      "id": "d84a4ebc",
+      "student_id": "S001",
+      "student_name": "Aiden",
+      "tutor": "Ms Lim",
+      "status": "approved",
+      "created": "2026-12-09 15:25:39",
+      "mode": "live",
+      "model": "claude-sonnet-5-5",
+      "notes": "Aiden did much better on quiz 2 (18/25). Factorising quadratics is now confident but he still forgets the ± when using the quadratic formula. Trig: mixes up sin and cos when finding the opposite side. Homework handed in on time all month",
+      "ai_draft": {
+        "report": {
+          "summary": "Aiden made a clear improvement from Topical Quiz 1 (14/25) to Topical Quiz 2 (18/25). Factorising quadratics is now a confident skill, and homework has been handed in on time all month. We are now focusing on two specific habits: remembering the ± in the quadratic formula, and choosing between sin and cos in trigonometry.",
+          "strengths": [
+            "Improved from 14/25 to 18/25 between Topical Quiz 1 and Topical Quiz 2.",
+            "Now confident when factorising quadratic expressions.",
+            "Handed in homework on time all month, which shows good consistency.",
+            "Linear graphs and simultaneous equations remain strong topics."
+          ],
+          "areas_to_improve": [
+            "Remembering the ± when using the quadratic formula, so that both solutions are found.",
+            "Trigonometry: Aiden sometimes mixes up sin and cos when finding the opposite side of a right-angled triangle."
+          ],
+          "next_steps": [
+            "Practise the quadratic formula, writing the ± at the very first step and checking that two answers are given.",
+            "Label the hypotenuse, opposite and adjacent sides on every trigonometry diagram before choosing sin, cos or tan (SOH-CAH-TOA).",
+            "Try the practice questions below and bring any working to the next lesson so we can go over it together.",
+            "Keep up the on-time homework habit."
+          ]
+        },
+        "practice_questions": [
+          {
+            "topic": "Trigonometry (finding the opposite side)",
+            "difficulty": "easy",
+            "question": "In a right-angled triangle, the hypotenuse is 12 cm long and one acute angle is 35°. Find the length of the side opposite the 35° angle, giving your answer correct to 2 decimal places.",
+            "answer": "6.88 cm",
+            "worked_solution": "The opposite side and the hypotenuse are involved, so use sin (SOH): sin 35° = opposite / 12. Opposite = 12 × sin 35° = 12 × 0.5736 = 6.88 cm (2 d.p.)."
+          },
+          {
+            "topic": "Quadratic equations (quadratic formula, remember ±)",
+            "difficulty": "medium",
+            "question": "Solve 2x² + 5x − 1 = 0, giving both answers correct to 2 decimal places.",
+            "answer": "x = 0.19 or x = −2.69",
+            "worked_solution": "a = 2, b = 5, c = −1. x = [−5 ± √(5² − 4(2)(−1))] / (2×2) = [−5 ± √33] / 4. √33 ≈ 5.7446. Using +: x = (−5 + 5.7446)/4 = 0.19. Using −: x = (−5 − 5.7446)/4 = −2.69. Both solutions are needed because of the ±."
+          },
+          {
+            "topic": "Trigonometry (choosing sin or cos in a context)",
+            "difficulty": "hard",
+            "question": "A 6 m ladder leans against a vertical wall. The ladder makes an angle of 62° with the horizontal ground. (a) Find how high up the wall the ladder reaches. (b) Find how far the foot of the ladder is from the wall. Give both answers correct to 2 decimal places.",
+            "answer": "(a) 5.30 m  (b) 2.82 m",
+            "worked_solution": "The ladder is the hypotenuse (6 m). The height up the wall is OPPOSITE the 62° angle, and the distance from the wall along the ground is ADJACENT to it. (a) sin 62° = height / 6, so height = 6 × sin 62° = 6 × 0.8829 = 5.30 m. (b) cos 62° = distance / 6, so distance = 6 × cos 62° = 6 × 0.4695 = 2.82 m."
+          }
+        ],
+        "missing_information": [
+          "The notes do not say which topics Topical Quiz 1 and Quiz 2 covered, so the report cannot say whether the score improvement relates to quadratics, trigonometry or both. Please add this if you want it mentioned.",
+          "Optional: the lesson date or period covered, and what you plan to cover in the next lesson, so the next steps can be more specific."
+        ]
+      },
+      "final_report": {
+        "summary": "Aiden made a clear improvement from Topical Quiz 1 (14/25) to Topical Quiz 2 (18/25). Factorising quadratics is now a confident skill, and homework has been handed in on time all month. We are now focusing on two specific habits: remembering the ± in the quadratic formula, and choosing between sin and cos in trigonometry.",
+        "strengths": [
+          "Improved from 14/25 to 18/25 between Topical Quiz 1 and Topical Quiz 2.",
+          "Now confident when factorising quadratic expressions.",
+          "Handed in homework on time all month, which shows good consistency.",
+          "Linear graphs and simultaneous equations remain strong topics."
+        ],
+        "areas_to_improve": [
+          "Remembering the ± when using the quadratic formula, so that both solutions are found.",
+          "Trigonometry: Aiden sometimes mixes up sin and cos when finding the opposite side of a right-angled triangle."
+        ],
+        "next_steps": [
+          "Practise the quadratic formula, writing the ± at the very first step and checking that two answers are given.",
+          "Label the hypotenuse, opposite and adjacent sides on every trigonometry diagram before choosing sin, cos or tan (SOH-CAH-TOA).",
+          "Try the practice questions below and bring any working to the next lesson so we can go over it together.",
+          "Keep up the on-time homework habit."
+        ]
+      },
+      "final_questions": [
+        {
+          "topic": "Trigonometry (finding the opposite side)",
+          "difficulty": "easy",
+          "question": "In a right-angled triangle, the hypotenuse is 12 cm long and one acute angle is 35°. Find the length of the side opposite the 35° angle, giving your answer correct to 2 decimal places.",
+          "answer": "6.88 cm",
+          "worked_solution": "The opposite side and the hypotenuse are involved, so use sin (SOH): sin 35° = opposite / 12. Opposite = 12 × sin 35° = 12 × 0.5736 = 6.88 cm (2 d.p.)."
+        },
+        {
+          "topic": "Quadratic equations (quadratic formula, remember ±)",
+          "difficulty": "medium",
+          "question": "Solve 2x² + 5x − 1 = 0, giving both answers correct to 2 decimal places.",
+          "answer": "x = 0.19 or x = −2.69",
+          "worked_solution": "a = 2, b = 5, c = −1. x = [−5 ± √(5² − 4(2)(−1))] / (2×2) = [−5 ± √33] / 4. √33 ≈ 5.7446. Using +: x = (−5 + 5.7446)/4 = 0.19. Using −: x = (−5 − 5.7446)/4 = −2.69. Both solutions are needed because of the ±."
+        },
+        {
+          "topic": "Trigonometry (choosing sin or cos in a context)",
+          "difficulty": "hard",
+          "question": "A 6 m ladder leans against a vertical wall. The ladder makes an angle of 62° with the horizontal ground. (a) Find how high up the wall the ladder reaches. (b) Find how far the foot of the ladder is from the wall. Give both answers correct to 2 decimal places.",
+          "answer": "(a) 5.30 m  (b) 2.82 m",
+          "worked_solution": "The ladder is the hypotenuse (6 m). The height up the wall is OPPOSITE the 62° angle, and the distance from the wall along the ground is ADJACENT to it. (a) sin 62° = height / 6, so height = 6 × sin 62° = 6 × 0.8829 = 5.30 m. (b) cos 62° = distance / 6, so distance = 6 × cos 62° = 6 × 0.4695 = 2.82 m."
+        }
+      ],
+      "flags": [
+        {
+          "severity": "warn",
+          "rule": "AI needs more information",
+          "detail": "The notes do not say which topics Topical Quiz 1 and Quiz 2 covered, so the report cannot say whether the score improvement relates to quadratics, trigonometry or both. Please add this if you want it mentioned."
+        },
+        {
+          "severity": "warn",
+          "rule": "AI needs more information",
+          "detail": "Optional: the lesson date or period covered, and what you plan to cover in the next lesson, so the next steps can be more specific."
+        }
+      ],
+      "edit_pct": 0
+    }
+  ],
+  "audit": [
+    {
+      "time": "2026-12-09 15:22:28",
+      "actor": "Ms Lim",
+      "action": "AI draft generated",
+      "detail": "Aiden, mode=live"
+    },
+    {
+      "time": "2026-12-09 15:25:39",
+      "actor": "Ms Lim",
+      "action": "Report approved",
+      "detail": "Aiden (d84a4ebc), 2 flag(s), 0% edited, mode=live"
+    }
+  ]
+}

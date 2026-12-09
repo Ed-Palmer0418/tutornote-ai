@@ -1,0 +1,128 @@
+{
+  "_comment": "DEMO MODE ONLY. Sample AI output used when no ANTHROPIC_API_KEY is set, so the app can be shown without internet access. Written in the same JSON shape the live model returns. Not real model output.",
+  "S001": {
+    "report": {
+      "summary": "[STUDENT] has made steady progress this month, improving from 14/25 to 18/25 on topical quizzes. Factorising quadratic expressions is now confident, and homework has been handed in on time every week.",
+      "strengths": [
+        "Factorises quadratic expressions accurately and quickly.",
+        "Consistent effort: all homework submitted on time this month."
+      ],
+      "areas_to_improve": [
+        "Sometimes leaves out the ± sign when using the quadratic formula, so only one answer is found.",
+        "Mixes up sine and cosine when finding the side opposite a given angle."
+      ],
+      "next_steps": [
+        "Short quadratic-formula drills at the start of each lesson, always writing both answers.",
+        "SOH-CAH-TOA labelling practice: mark opposite, adjacent and hypotenuse before choosing a ratio."
+      ]
+    },
+    "practice_questions": [
+      {
+        "topic": "Quadratic equations",
+        "difficulty": "easy",
+        "question": "Solve x² − 5x + 6 = 0.",
+        "answer": "x = 2 or x = 3",
+        "worked_solution": "Factorise: (x − 2)(x − 3) = 0, so x − 2 = 0 or x − 3 = 0, giving x = 2 or x = 3."
+      },
+      {
+        "topic": "Quadratic equations",
+        "difficulty": "medium",
+        "question": "Solve 2x² + 3x − 7 = 0, giving your answers correct to 2 decimal places.",
+        "answer": "x = 1.27 or x = −2.77",
+        "worked_solution": "a = 2, b = 3, c = −7. x = [−3 ± √(9 + 56)] / 4 = (−3 ± √65) / 4. √65 ≈ 8.062, so x ≈ 5.062/4 = 1.27 or x ≈ −11.062/4 = −2.77. Remember the ± gives TWO answers."
+      },
+      {
+        "topic": "Trigonometry",
+        "difficulty": "medium",
+        "question": "In right-angled triangle ABC, angle B = 90°, angle A = 35° and the hypotenuse AC = 12 cm. Find BC, the side opposite angle A, correct to 3 significant figures.",
+        "answer": "BC = 6.88 cm",
+        "worked_solution": "BC is opposite angle A and AC is the hypotenuse, so use sine: sin 35° = BC / 12. BC = 12 × sin 35° = 12 × 0.5736 = 6.88 cm (3 s.f.)."
+      }
+    ],
+    "missing_information": []
+  },
+  "S002": {
+    "report": {
+      "summary": "[STUDENT] has improved from 61/100 to 68/100 across two practice papers. She is attentive in class and asks good questions. Our focus now is on \"before and after\" ratio problems and percentage change.",
+      "strengths": [
+        "Very attentive in lessons and asks thoughtful questions.",
+        "Confident with simple percentage calculations."
+      ],
+      "areas_to_improve": [
+        "Ratio questions where the total changes (\"before and after\" problems).",
+        "Percentage increase and decrease questions."
+      ],
+      "next_steps": [
+        "Practise drawing before-and-after models for ratio questions.",
+        "Use the rule: percentage change = change ÷ original × 100%."
+      ]
+    },
+    "practice_questions": [
+      {
+        "topic": "Ratio",
+        "difficulty": "medium",
+        "question": "The ratio of Ali's marbles to Ben's marbles is 3 : 5. After Ben gives Ali 12 marbles, they have the same number of marbles. How many marbles did Ali have at first?",
+        "answer": "36 marbles",
+        "worked_solution": "Total = 3 + 5 = 8 units and the total does not change. At the end they are equal, so each has 4 units. Ben gave away 5 − 4 = 1 unit = 12 marbles. Ali had 3 units = 3 × 12 = 36 marbles."
+      },
+      {
+        "topic": "Percentage",
+        "difficulty": "easy",
+        "question": "A bag costs $40. Its price is increased by 15%. What is the new price?",
+        "answer": "$46",
+        "worked_solution": "15% of $40 = 0.15 × 40 = $6. New price = $40 + $6 = $46."
+      },
+      {
+        "topic": "Percentage",
+        "difficulty": "medium",
+        "question": "The price of a shirt was reduced from $50 to $42. Find the percentage decrease.",
+        "answer": "16%",
+        "worked_solution": "Decrease = $50 − $42 = $8. Percentage decrease = 8 ÷ 50 × 100% = 16%."
+      }
+    ],
+    "missing_information": []
+  },
+  "S003": {
+    "report": {
+      "summary": "[STUDENT]'s chapter test score rose from 22/40 to 27/40. He understands series circuits well and can list the signs of a chemical change. We are now working on current in parallel circuits and telling physical and chemical changes apart.",
+      "strengths": [
+        "Good understanding of series circuits.",
+        "Can list the signs of a chemical change."
+      ],
+      "areas_to_improve": [
+        "Current in parallel branches of a circuit.",
+        "Telling physical changes apart from chemical changes in examples."
+      ],
+      "next_steps": [
+        "Circuit-drawing practice that labels the current in each branch.",
+        "Sorting activity: classify everyday changes as physical or chemical, with reasons."
+      ]
+    },
+    "practice_questions": [
+      {
+        "topic": "Electricity",
+        "difficulty": "easy",
+        "question": "A 6 V battery is connected in series with a 2 Ω resistor and a 4 Ω resistor. What current flows in the circuit?",
+        "answer": "1 A",
+        "worked_solution": "In series, total resistance = 2 + 4 = 6 Ω. Current I = V / R = 6 / 6 = 1 A."
+      },
+      {
+        "topic": "Electricity",
+        "difficulty": "medium",
+        "question": "Two identical bulbs are connected in parallel to a cell. The ammeter next to the cell reads 0.8 A. What is the current through each bulb?",
+        "answer": "0.4 A",
+        "worked_solution": "In a parallel circuit the main current splits between the branches. The bulbs are identical, so the current divides equally: 0.8 A ÷ 2 = 0.4 A in each bulb."
+      },
+      {
+        "topic": "Chemical changes",
+        "difficulty": "easy",
+        "question": "Which of the following is a chemical change? (a) melting ice (b) dissolving sugar in water (c) burning paper (d) cutting wood",
+        "answer": "(c) burning paper",
+        "worked_solution": "Burning produces new substances (ash, carbon dioxide, water vapour) and cannot be reversed easily, so it is a chemical change. The other three change only the form or state; no new substance is made."
+      }
+    ],
+    "missing_information": [
+      "The notes do not mention homework or class participation. Add a line if you want this in the report."
+    ]
+  }
+}
