@@ -1,0 +1,17 @@
+{
+  "name": "tutornote-ai-js",
+  "version": "1.0.0",
+  "description": "TutorNote AI - JavaScript (Node.js) version of the prototype",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/guardrails.test.js",
+    "evaluate": "node evaluate.js"
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "express": "^5.3.0"
+  }
+}

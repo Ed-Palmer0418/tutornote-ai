@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TutorNote AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h1>📝 TutorNote AI</h1>
+    <p class="label">View as</p>
+    <label><input type="radio" name="role" value="tutor" checked> Tutor</label>
+    <label><input type="radio" name="role" value="parent"> Parent</label>
+    <label><input type="radio" name="role" value="owner"> Centre owner</label>
+    <div id="mode" class="mode"></div>
+    <p class="caption">Prototype for BELLS Module 8 - Edward<br>JavaScript (Node.js) version</p>
+  </aside>
+
+  <main>
+    <!-- ============ TUTOR ============ -->
+    <section id="view-tutor">
+      <h2>Tutor workspace</h2>
+      <p class="caption">Step 1 Notes → Step 2 AI draft → Step 3 Checks &amp; edit → Step 4 Approve</p>
+      <label class="field">Student <select id="t-student"></select></label>
+      <div class="cols">
+        <div class="col-main">
+          <h3>Step 1 - Your lesson notes</h3>
+          <label class="field">Rough notes are fine - the AI will turn them into a parent report.
+            <textarea id="t-notes" rows="6" placeholder="e.g. Did better on quiz 2. Still forgets ± in quadratic formula..."></textarea>
+          </label>
+          <label class="field">Number of practice questions: <b id="t-nq-val">3</b>
+            <input id="t-nq" type="range" min="1" max="5" value="3">
+          </label>
+          <button id="t-generate" class="primary" disabled>Step 2 - Generate AI draft</button>
+          <span id="t-spinner" class="caption hidden">Asking the AI for a draft...</span>
+        </div>
+        <div class="col-side" id="t-record"></div>
+      </div>
+
+      <div id="t-draft" class="hidden">
+        <hr>
+        <h3>Step 2 - AI draft</h3>
+        <div id="t-modebox"></div>
+        <details><summary>Privacy check: exactly what was sent to the AI (name removed)</summary><pre id="t-sent"></pre></details>
+
+        <h3>Step 3 - Automatic checks</h3>
+        <div id="t-flags"></div>
+        <p><b>Edit the parent report</b> (one point per line)</p>
+        <label class="field">Summary<textarea id="t-summary" rows="3"></textarea></label>
+        <label class="field">Strengths<textarea id="t-strengths" rows="3"></textarea></label>
+        <label class="field">Areas to improve<textarea id="t-improve" rows="3"></textarea></label>
+        <label class="field">Next steps<textarea id="t-next" rows="3"></textarea></label>
+        <p><b>Practice questions - check every answer</b></p>
+        <div id="t-questions"></div>
+
+        <h3>Step 4 - Approve or reject</h3>
+        <label><input type="checkbox" id="t-ok1"> I have read the whole report and it is accurate and fair.</label><br>
+        <label><input type="checkbox" id="t-ok2"> I have checked every practice-question answer.</label>
+        <div id="t-blocking"></div>
+        <div class="buttons">
+          <button id="t-approve" class="primary" disabled>✅ Approve and release to parent</button>
+          <button id="t-reject">❌ Reject draft</button>
+        </div>
+        <div id="t-result"></div>
+      </div>
+    </section>
+
+    <!-- ============ PARENT ============ -->
+    <section id="view-parent" class="hidden">
+      <h2>Parent portal</h2>
+      <p class="caption">Only reports approved by your child's tutor appear here.</p>
+      <label class="field">Your child <select id="p-student"></select></label>
+      <div id="p-reports"></div>
+    </section>
+
+    <!-- ============ OWNER ============ -->
+    <section id="view-owner" class="hidden">
+      <h2>Centre owner dashboard</h2>
+      <div id="o-metrics" class="metrics"></div>
+      <h3>Automatic-check flags raised on AI drafts</h3>
+      <div id="o-flags"></div>
+      <h3>Reports</h3>
+      <div id="o-reports"></div>
+      <h3>Audit log</h3>
+      <div id="o-audit"></div>
+      <button id="o-reset">Reset demo data</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

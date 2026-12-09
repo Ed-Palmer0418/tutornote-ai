@@ -14,7 +14,17 @@ Tutor notes ──► name removed ──► Claude (draft) ──► automatic 
                                                                     └──► audit log / owner dashboard
 ```
 
-## Run it
+## Two versions
+
+| Version | Folder | Run with |
+|---|---|---|
+| **Python** (Streamlit) | this folder | `streamlit run app.py` → http://localhost:8501 |
+| **JavaScript** (Node.js + Express) | [`javascript/`](javascript/) | `npm install` then `npm start` → http://localhost:3000 |
+
+Both versions have the same features and use the same model, prompt and safety checks.
+See [`javascript/README.md`](javascript/README.md) for the JavaScript version.
+
+## Run it (Python version)
 
 ```bash
 python -m venv venv

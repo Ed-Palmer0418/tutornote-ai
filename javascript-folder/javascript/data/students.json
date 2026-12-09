@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S001",
+    "first_name": "Aiden",
+    "level": "Secondary 3",
+    "subject": "E-Maths",
+    "parent_name": "Mrs Tan",
+    "tutor": "Ms Lim",
+    "weak_topics": ["Quadratic equations", "Trigonometry"],
+    "strong_topics": ["Linear graphs", "Simultaneous equations"],
+    "recent_scores": [
+      {"assessment": "Topical quiz 1", "score": 14, "out_of": 25},
+      {"assessment": "Topical quiz 2", "score": 18, "out_of": 25}
+    ]
+  },
+  {
+    "id": "S002",
+    "first_name": "Priya",
+    "level": "Primary 6",
+    "subject": "Mathematics",
+    "parent_name": "Mr Raj",
+    "tutor": "Mr Koh",
+    "weak_topics": ["Ratio", "Percentage"],
+    "strong_topics": ["Fractions", "Area and perimeter"],
+    "recent_scores": [
+      {"assessment": "Practice paper A", "score": 61, "out_of": 100},
+      {"assessment": "Practice paper B", "score": 68, "out_of": 100}
+    ]
+  },
+  {
+    "id": "S003",
+    "first_name": "Wei Jie",
+    "level": "Secondary 2",
+    "subject": "Science",
+    "parent_name": "Ms Ong",
+    "tutor": "Ms Lim",
+    "weak_topics": ["Electricity", "Chemical changes"],
+    "strong_topics": ["Cells", "Ecology"],
+    "recent_scores": [
+      {"assessment": "Chapter test 4", "score": 22, "out_of": 40},
+      {"assessment": "Chapter test 5", "score": 27, "out_of": 40}
+    ]
+  }
+]
