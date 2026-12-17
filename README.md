@@ -3,8 +3,7 @@
 AI-assisted progress reports and practice questions for a small tuition centre.
 Prototype for **BELLS Module 8: Problem Solving for IT Professionals**, by Edward.
 
-A tutor types rough lesson notes. Claude (Anthropic, model `claude-sonnet-5-5`)
-drafts a parent progress report and practice questions on the student's weak
+A tutor types rough lesson notes. generates a parent progress report and practice questions on the student's weak
 topics. Automatic checks flag problems, the tutor edits and approves, and only
 then can the parent see the report. The centre owner sees a quality dashboard
 and an audit log.
